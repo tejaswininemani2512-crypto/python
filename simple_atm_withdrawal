@@ -1,0 +1,13 @@
+balance=int(input("Enter the account balance:"))
+withdrawal=int(input("Enter the amount to be withdrawed:"))
+updated_balance = 0
+
+if(withdrawal % 100 != 0):
+ print("The entered amount should be a multiple of 100")
+
+elif(withdrawal > balance):
+    print("Withdrawal amount should not exceed the available balance\n insufficient balance!!!")
+
+else:
+     updated_balance= balance- withdrawal
+     print("The updated balance:",updated_balance)
